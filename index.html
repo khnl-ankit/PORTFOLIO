@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ankit Khanal — Frontend Developer & UI/UX Designer crafting minimalist digital interfaces, design systems, and interactive web experiences.">
+  <title>Ankit Khanal — Frontend Developer &amp; UI/UX Designer</title>
+
+  <!-- Fonts: Instrument Serif (Editorial Display), Inter (UI Sans), JetBrains Mono (Technical Meta) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem("portfolio-theme");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Subtle Editorial Grain & Cursor Spotlight -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Skip to Content -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Ankit Khanal Home">
+        <span class="brand-mark">AK</span>
+        <span class="brand-name">Ankit Khanal</span>
+      </a>
+
+      <div class="availability-pill" title="Open for freelance and full-time opportunities">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Available for select work</span>
+      </div>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#approach" class="nav-link">Approach</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link nav-cta">Let&rsquo;s Talk</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          type="button"
+          aria-pressed="false"
+          aria-label="Switch to light theme"
+          title="Toggle dark or light theme"
+        >
+          <svg class="theme-icon icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"/>
+            <path d="M12 2V4.5M12 19.5V22M4.93 4.93L6.7 6.7M17.3 17.3L19.07 19.07M2 12H4.5M19.5 12H22M4.93 19.07L6.7 17.3M17.3 6.7L19.07 4.93" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+          <svg class="theme-icon icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.354 15.354A9 9 0 0 1 8.646 3.646 9.003 9.003 0 0 0 12 21a9.003 9.003 0 0 0 8.354-5.646Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="theme-label" id="themeLabel">Light</span>
+        </button>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+          aria-label="Open navigation menu"
+        >
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <nav class="mobile-nav-links" aria-label="Mobile navigation">
+      <a href="#work" class="mobile-link"><span>01</span> Selected Work</a>
+      <a href="#approach" class="mobile-link"><span>02</span> Approach</a>
+      <a href="#about" class="mobile-link"><span>03</span> About &amp; Toolkit</a>
+      <a href="#contact" class="mobile-link"><span>04</span> Contact</a>
+    </nav>
+    <div class="mobile-nav-footer">
+      <p class="mono-label">Direct Email</p>
+      <a href="mailto:ankiya91@gmail.com" class="mobile-email">ankiya91@gmail.com</a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="hero-meta reveal">
+              <span class="mono-tag">Frontend Developer &amp; UI/UX Designer</span>
+              <span class="meta-divider" aria-hidden="true">/</span>
+              <span class="mono-tag muted">Portfolio &mdash; 2026 Edition</span>
+            </div>
+
+            <h1 class="hero-title reveal" data-delay="100">
+              Designing digital interfaces with
+              <em>clarity</em>, <em>rhythm</em>, and
+              <span class="nowrap">quiet precision.</span>
+            </h1>
+
+            <p class="hero-lead reveal" data-delay="180">
+              I&rsquo;m Ankit Khanal. I bridge visual craft and front-end architecture to build
+              fast, accessible web products, scalable design systems, and tactile user experiences.
+            </p>
+
+            <div class="hero-actions reveal" data-delay="240">
+              <a href="#work" class="btn btn-primary">
+                <span>Explore Selected Work</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a href="#contact" class="btn btn-ghost">Start a Conversation</a>
+            </div>
+          </div>
+
+          <div class="hero-mockup reveal" data-delay="160" aria-label="Interactive UI design system mockup">
+            <div class="mockup-ambient" aria-hidden="true"></div>
+
+            <!-- Main Floating Interface Window -->
+            <div class="mockup-window">
+              <div class="mockup-topbar">
+                <div class="mockup-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="mono-tag muted">ui-system.tokens</span>
+                <span class="mockup-badge">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  Live
+                </span>
+              </div>
+
+              <div class="mockup-body">
+                <div class="mockup-specimen">
+                  <span class="specimen-glyph">Aa</span>
+                  <div class="specimen-meta">
+                    <span class="mono-tag">Instrument Serif</span>
+                    <span class="specimen-sub">Fluid Scale &middot; 1.250</span>
+                  </div>
+                </div>
+
+                <div class="mockup-swatches" aria-hidden="true">
+                  <div class="swatch-item">
+                    <span class="swatch-chip swatch-dark"></span>
+                    <span class="mono-tag muted">#0A0A0C</span>
+                  </div>
+                  <div class="swatch-item">
+                    <span class="swatch-chip swatch-gold"></span>
+                    <span class="mono-tag muted">#DFC496</span>
+                  </div>
+                  <div class="swatch-item">
+                    <span class="swatch-chip swatch-light"></span>
+                    <span class="mono-tag muted">#F4F4F5</span>
+                  </div>
+                </div>
+
+                <div class="mockup-chart" aria-hidden="true">
+                  <div class="mockup-chart-head">
+                    <span class="mono-tag muted">Interaction Velocity</span>
+                    <span class="mockup-metric">16.6ms</span>
+                  </div>
+                  <svg viewBox="0 0 260 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4 50C28 48 40 24 68 28C96 32 108 14 138 20C168 26 188 10 218 14C236 16 246 8 256 6" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M4 50C28 48 40 24 68 28C96 32 108 14 138 20C168 26 188 10 218 14C236 16 246 8 256 6V62H4V50Z" fill="url(#heroMockupGrad)" fill-opacity="0.22"/>
+                    <circle cx="138" cy="20" r="3.5" fill="var(--accent)"/>
+                    <circle cx="256" cy="6" r="3.5" fill="var(--status-green)"/>
+                    <defs>
+                      <linearGradient id="heroMockupGrad" x1="130" y1="6" x2="130" y2="62" gradientUnits="userSpaceOnUse">
+                        <stop stop-color="var(--accent)"/>
+                        <stop offset="1" stop-color="var(--accent)" stop-opacity="0"/>
+                      </linearGradient>
+                    </defs>
+                  </svg>
+                </div>
+
+                <div class="mockup-controls">
+                  <span class="mockup-pill-primary">Component</span>
+                  <button type="button" class="mockup-pill-ghost" id="mockupThemeBtn" aria-label="Toggle theme from preview">
+                    <span id="mockupVariantLabel">Variant / Dark</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Satellite Card: Top Right -->
+            <div class="mockup-float mockup-float-top" aria-hidden="true">
+              <span class="mono-tag muted">Accessibility</span>
+              <strong class="float-value">WCAG <em>AA</em></strong>
+              <span class="float-sub">14.2:1 Contrast Ratio</span>
+            </div>
+
+            <!-- Floating Satellite Card: Bottom Left -->
+            <div class="mockup-float mockup-float-bottom" aria-hidden="true">
+              <div class="score-ring">99</div>
+              <div>
+                <span class="mono-tag muted">Performance</span>
+                <span class="float-sub">Zero Layout Shift</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Capabilities Strip -->
+        <div class="disciplines-bar reveal" data-delay="300">
+          <div class="discipline-item">
+            <span class="mono-index">01</span>
+            <span>UI/UX Architecture</span>
+          </div>
+          <div class="discipline-item">
+            <span class="mono-index">02</span>
+            <span>Design Systems</span>
+          </div>
+          <div class="discipline-item">
+            <span class="mono-index">03</span>
+            <span>Frontend Engineering</span>
+          </div>
+          <div class="discipline-item">
+            <span class="mono-index">04</span>
+            <span>Micro-Interactions</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work Section -->
+    <section class="section work-section" id="work">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-kicker"><span class="mono-index">01</span> Selected Case Studies</p>
+            <h2 class="section-title">Crafted products &amp; <em>systems</em></h2>
+          </div>
+
+          <div class="filter-group" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-btn" type="button" data-filter="uiux" role="tab" aria-selected="false">UI/UX Design</button>
+            <button class="filter-btn" type="button" data-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+            <button class="filter-btn" type="button" data-filter="systems" role="tab" aria-selected="false">Design Systems</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 1 -->
+          <article class="project-card reveal" data-category="uiux frontend" data-project="vespera">
+            <div class="project-visual">
+              <!-- Bespoke UI Dashboard SVG Preview -->
+              <svg viewBox="0 0 640 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vespera wealth analytics interface mockup">
+                <rect width="640" height="400" fill="#121216"/>
+                <rect x="44" y="38" width="552" height="324" rx="14" fill="#18181D" stroke="rgba(255,255,255,0.09)"/>
+                <!-- Top Window Bar -->
+                <circle cx="70" cy="60" r="4" fill="rgba(255,255,255,0.18)"/>
+                <circle cx="84" cy="60" r="4" fill="rgba(255,255,255,0.12)"/>
+                <circle cx="98" cy="60" r="4" fill="rgba(255,255,255,0.08)"/>
+                <rect x="240" y="54" width="160" height="12" rx="6" fill="rgba(255,255,255,0.06)"/>
+                <line x1="44" y1="82" x2="596" y2="82" stroke="rgba(255,255,255,0.07)"/>
+                <!-- Sidebar -->
+                <rect x="64" y="102" width="108" height="240" rx="8" fill="#131317" stroke="rgba(255,255,255,0.05)"/>
+                <rect x="78" y="122" width="76" height="10" rx="5" fill="#DFC496" fill-opacity="0.7"/>
+                <rect x="78" y="148" width="62" height="8" rx="4" fill="rgba(255,255,255,0.14)"/>
+                <rect x="78" y="170" width="68" height="8" rx="4" fill="rgba(255,255,255,0.1)"/>
+                <rect x="78" y="192" width="54" height="8" rx="4" fill="rgba(255,255,255,0.1)"/>
+                <!-- KPI Cards -->
+                <rect x="190" y="102" width="186" height="74" rx="8" fill="#1E1E24" stroke="rgba(255,255,255,0.07)"/>
+                <rect x="206" y="118" width="64" height="7" rx="3.5" fill="rgba(255,255,255,0.2)"/>
+                <rect x="206" y="138" width="110" height="16" rx="4" fill="#F4F4F5" fill-opacity="0.88"/>
+                <rect x="390" y="102" width="186" height="74" rx="8" fill="#1E1E24" stroke="rgba(255,255,255,0.07)"/>
+                <rect x="406" y="118" width="72" height="7" rx="3.5" fill="rgba(255,255,255,0.2)"/>
+                <rect x="406" y="138" width="96" height="16" rx="4" fill="#DFC496"/>
+                <!-- Main Chart Area -->
+                <rect x="190" y="192" width="386" height="150" rx="8" fill="#141419" stroke="rgba(255,255,255,0.06)"/>
+                <path d="M210 306C250 296 270 258 310 264C350 270 370 222 414 232C458 242 490 206 556 214" stroke="#DFC496" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M210 306C250 296 270 258 310 264C350 270 370 222 414 232C458 242 490 206 556 214V328H210V306Z" fill="url(#vesperaGrad)" fill-opacity="0.22"/>
+                <circle cx="414" cy="232" r="5" fill="#DFC496"/>
+                <circle cx="414" cy="232" r="10" stroke="#DFC496" stroke-opacity="0.35"/>
+                <defs>
+                  <linearGradient id="vesperaGrad" x1="383" y1="206" x2="383" y2="328" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#DFC496"/>
+                    <stop offset="1" stop-color="#DFC496" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+              <span class="project-year">2026</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>UI/UX Design</span>
+                <span>Frontend</span>
+                <span>Fintech</span>
+              </div>
+              <h3 class="project-title">Vespera &mdash; Wealth &amp; Portfolio Analytics</h3>
+              <p class="project-desc">
+                Redesigned a complex multi-currency treasury workspace into a calm, high-contrast
+                dark interface with real-time charting and keyboard-first workflows.
+              </p>
+              <button class="project-link" type="button" data-open-project="vespera">
+                <span>Read Case Study</span>
+                <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal" data-category="systems frontend" data-project="kinetix">
+            <div class="project-visual">
+              <svg viewBox="0 0 640 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Kinetix UI component tokens and design system architecture">
+                <rect width="640" height="400" fill="#121216"/>
+                <!-- Token Swatches & Grid -->
+                <rect x="56" y="48" width="160" height="140" rx="12" fill="#191920" stroke="rgba(255,255,255,0.08)"/>
+                <circle cx="96" cy="94" r="20" fill="#DFC496"/>
+                <circle cx="136" cy="94" r="20" fill="#F4F4F5"/>
+                <circle cx="176" cy="94" r="20" fill="#27272A" stroke="rgba(255,255,255,0.2)"/>
+                <rect x="76" y="138" width="120" height="8" rx="4" fill="rgba(255,255,255,0.16)"/>
+                <rect x="76" y="156" width="84" height="8" rx="4" fill="rgba(255,255,255,0.08)"/>
+
+                <!-- Component Card -->
+                <rect x="236" y="48" width="348" height="140" rx="12" fill="#191920" stroke="rgba(255,255,255,0.08)"/>
+                <rect x="262" y="76" width="124" height="34" rx="17" fill="#DFC496"/>
+                <rect x="284" y="89" width="80" height="8" rx="4" fill="#121216"/>
+                <rect x="400" y="76" width="124" height="34" rx="17" stroke="rgba(255,255,255,0.22)"/>
+                <rect x="422" y="89" width="80" height="8" rx="4" fill="rgba(255,255,255,0.7)"/>
+                <rect x="262" y="130" width="296" height="32" rx="8" fill="#121216" stroke="rgba(255,255,255,0.1)"/>
+                <circle cx="536" cy="146" r="6" fill="#4ADE80"/>
+
+                <!-- Typography & Spacing Scale -->
+                <rect x="56" y="208" width="528" height="144" rx="12" fill="#17171C" stroke="rgba(255,255,255,0.08)"/>
+                <text x="84" y="266" fill="#F4F4F5" font-family="Georgia, serif" font-size="38" font-style="italic">Aa Bb Cc</text>
+                <rect x="84" y="294" width="200" height="8" rx="4" fill="rgba(255,255,255,0.12)"/>
+                <rect x="84" y="314" width="144" height="8" rx="4" fill="rgba(255,255,255,0.07)"/>
+                <rect x="330" y="236" width="224" height="12" rx="4" fill="rgba(223,196,150,0.35)"/>
+                <rect x="330" y="262" width="176" height="12" rx="4" fill="rgba(255,255,255,0.14)"/>
+                <rect x="330" y="288" width="128" height="12" rx="4" fill="rgba(255,255,255,0.1)"/>
+                <rect x="330" y="314" width="80" height="12" rx="4" fill="rgba(255,255,255,0.07)"/>
+              </svg>
+              <span class="project-year">2025</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>Design System</span>
+                <span>WCAG AA</span>
+                <span>CSS Tokens</span>
+              </div>
+              <h3 class="project-title">Kinetix UI &mdash; Modular Design System</h3>
+              <p class="project-desc">
+                Built a token-driven component library of 42 accessible primitives shared across
+                Figma and production web apps, cutting UI handoff time by half.
+              </p>
+              <button class="project-link" type="button" data-open-project="kinetix">
+                <span>Read Case Study</span>
+                <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal" data-category="uiux" data-project="monolith">
+            <div class="project-visual">
+              <svg viewBox="0 0 640 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Monolith architectural editorial layout mockup">
+                <rect width="640" height="400" fill="#121216"/>
+                <!-- Editorial Spread -->
+                <rect x="72" y="42" width="496" height="316" rx="10" fill="#18181D" stroke="rgba(255,255,255,0.09)"/>
+                <line x1="320" y1="42" x2="320" y2="358" stroke="rgba(255,255,255,0.06)"/>
+                <text x="104" y="102" fill="#DFC496" font-family="monospace" font-size="11" letter-spacing="2">ISSUE NO. 14</text>
+                <text x="104" y="148" fill="#F4F4F5" font-family="Georgia, serif" font-size="32">Form &amp;</text>
+                <text x="104" y="184" fill="#F4F4F5" font-family="Georgia, serif" font-size="32" font-style="italic">Silence</text>
+                <rect x="104" y="216" width="176" height="7" rx="3.5" fill="rgba(255,255,255,0.2)"/>
+                <rect x="104" y="234" width="160" height="7" rx="3.5" fill="rgba(255,255,255,0.14)"/>
+                <rect x="104" y="252" width="140" height="7" rx="3.5" fill="rgba(255,255,255,0.1)"/>
+                <rect x="104" y="294" width="96" height="28" rx="14" stroke="#DFC496" stroke-opacity="0.7"/>
+                <!-- Architectural Geometric Photo Placeholder -->
+                <rect x="352" y="76" width="184" height="248" rx="6" fill="#121215" stroke="rgba(255,255,255,0.08)"/>
+                <path d="M352 250L444 134L536 250V324H352V250Z" fill="#23232A"/>
+                <circle cx="444" cy="146" r="28" fill="#DFC496" fill-opacity="0.18"/>
+                <line x1="382" y1="296" x2="506" y2="296" stroke="rgba(255,255,255,0.25)"/>
+              </svg>
+              <span class="project-year">2025</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>Editorial Web</span>
+                <span>Typography</span>
+                <span>Art Direction</span>
+              </div>
+              <h3 class="project-title">Monolith &mdash; Architectural Journal</h3>
+              <p class="project-desc">
+                An immersive digital publication pairing Swiss typographic grids with fluid
+                scroll-linked chapter transitions and distraction-free longform reading.
+              </p>
+              <button class="project-link" type="button" data-open-project="monolith">
+                <span>Read Case Study</span>
+                <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal" data-category="frontend systems" data-project="aura">
+            <div class="project-visual">
+              <svg viewBox="0 0 640 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Aura spatial audio web synthesizer interface mockup">
+                <rect width="640" height="400" fill="#121216"/>
+                <rect x="64" y="48" width="512" height="304" rx="16" fill="#18181D" stroke="rgba(255,255,255,0.09)"/>
+                <!-- Waveform Display -->
+                <rect x="92" y="76" width="456" height="122" rx="10" fill="#101014" stroke="rgba(255,255,255,0.06)"/>
+                <path d="M114 137C134 137 142 96 162 96C182 96 190 176 210 176C230 176 238 110 258 110C278 110 286 164 306 164C326 164 334 94 354 94C374 94 382 178 402 178C422 178 430 116 450 116C470 116 478 152 498 152C514 152 520 137 528 137" stroke="#DFC496" stroke-width="2.4" stroke-linecap="round"/>
+                <!-- Rotary Controls -->
+                <circle cx="152" cy="272" r="36" fill="#121217" stroke="rgba(255,255,255,0.16)" stroke-width="2"/>
+                <path d="M152 272L174 250" stroke="#DFC496" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="264" cy="272" r="36" fill="#121217" stroke="rgba(255,255,255,0.16)" stroke-width="2"/>
+                <path d="M264 272L244 246" stroke="#F4F4F5" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="376" cy="272" r="36" fill="#121217" stroke="rgba(255,255,255,0.16)" stroke-width="2"/>
+                <path d="M376 272L400 264" stroke="#DFC496" stroke-width="2.5" stroke-linecap="round"/>
+                <!-- Sliders -->
+                <rect x="456" y="232" width="12" height="80" rx="6" fill="#111115"/>
+                <rect x="456" y="258" width="12" height="54" rx="6" fill="#DFC496"/>
+                <rect x="492" y="232" width="12" height="80" rx="6" fill="#111115"/>
+                <rect x="492" y="274" width="12" height="38" rx="6" fill="rgba(255,255,255,0.45)"/>
+                <rect x="528" y="232" width="12" height="80" rx="6" fill="#111115"/>
+                <rect x="528" y="246" width="12" height="66" rx="6" fill="#DFC496"/>
+              </svg>
+              <span class="project-year">2024</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>Interactive UI</span>
+                <span>Web Audio</span>
+                <span>Motion</span>
+              </div>
+              <h3 class="project-title">Aura &mdash; Spatial Audio Web Studio</h3>
+              <p class="project-desc">
+                Tactile browser-based synthesizer featuring 60fps canvas waveforms, rotary pointer
+                gestures, and a modular hardware-inspired dark control surface.
+              </p>
+              <button class="project-link" type="button" data-open-project="aura">
+                <span>Read Case Study</span>
+                <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Approach & Process Section -->
+    <section class="section approach-section" id="approach">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-kicker"><span class="mono-index">02</span> Approach</p>
+            <h2 class="section-title">Where design thinking meets <em>clean code</em></h2>
+          </div>
+          <p class="section-aside">
+            Every pixel has a structural reason. I design in systems and build directly for the
+            browser so prototypes feel real from day one.
+          </p>
+        </div>
+
+        <div class="approach-grid">
+          <div class="approach-card reveal">
+            <span class="mono-index">01 / DISCOVERY</span>
+            <h3>UX Strategy &amp; Information Architecture</h3>
+            <p>
+              Distilling complex user journeys into clear flows, wireframes, and purposeful
+              hierarchies before committing to visual polish.
+            </p>
+            <ul class="detail-list">
+              <li>User flows &amp; rapid prototyping</li>
+              <li>Content &amp; typographic hierarchy</li>
+              <li>Usability audits &amp; heuristic reviews</li>
+            </ul>
+          </div>
+
+          <div class="approach-card reveal" data-delay="100">
+            <span class="mono-index">02 / CRAFT</span>
+            <h3>Interface Design &amp; Token Systems</h3>
+            <p>
+              Establishing cohesive color, spacing, and typography tokens in Figma that map 1:1
+              to production stylesheets and component APIs.
+            </p>
+            <ul class="detail-list">
+              <li>Responsive layout &amp; grid systems</li>
+              <li>Multi-theme semantic design tokens</li>
+              <li>Component states &amp; edge-case specs</li>
+            </ul>
+          </div>
+
+          <div class="approach-card reveal" data-delay="200">
+            <span class="mono-index">03 / ENGINEERING</span>
+            <h3>Frontend Architecture &amp; Motion</h3>
+            <p>
+              Writing semantic HTML, resilient modern CSS, and lean JavaScript focused on 60fps
+              interactions, Core Web Vitals, and WCAG accessibility.
+            </p>
+            <ul class="detail-list">
+              <li>Semantic markup &amp; keyboard navigation</li>
+              <li>Fluid CSS Grid, Subgrid &amp; Clamp scales</li>
+              <li>Physics-inspired micro-interactions</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Toolkit Section -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="about-layout">
+          <div class="about-narrative reveal">
+            <p class="section-kicker"><span class="mono-index">03</span> About</p>
+            <h2 class="section-title">
+              Obsessed with the quiet details users <em>feel</em> before they notice.
+            </h2>
+            <p class="about-copy">
+              I&rsquo;m a frontend developer and UI/UX designer who enjoys working at the
+              intersection of editorial restraint and interactive engineering. Whether shaping
+              a SaaS dashboard or a brand flagship, I aim for interfaces that feel effortless,
+              legible, and enduring.
+            </p>
+            <p class="about-copy">
+              When I&rsquo;m not refining spacing scales or debugging CSS animations, I explore
+              Swiss typography, generative graphics, and minimal product photography.
+            </p>
+
+            <div class="metrics-row">
+              <div class="metric">
+                <span class="metric-value">4+</span>
+                <span class="metric-label">Years crafting web UI</span>
+              </div>
+              <div class="metric">
+                <span class="metric-value">25+</span>
+                <span class="metric-label">Shipped interfaces</span>
+              </div>
+              <div class="metric">
+                <span class="metric-value">99</span>
+                <span class="metric-label">Avg. Lighthouse score</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-ledger reveal" data-delay="150">
+            <div class="ledger-block">
+              <h3 class="mono-label">Experience Highlights</h3>
+              <div class="ledger-row">
+                <div>
+                  <strong>Senior Frontend &amp; UI Designer</strong>
+                  <span class="ledger-org">Independent Studio</span>
+                </div>
+                <span class="mono-tag muted">2024 &mdash; Present</span>
+              </div>
+              <div class="ledger-row">
+                <div>
+                  <strong>UI/UX Engineer</strong>
+                  <span class="ledger-org">Digital Product Labs</span>
+                </div>
+                <span class="mono-tag muted">2022 &mdash; 2024</span>
+              </div>
+              <div class="ledger-row">
+                <div>
+                  <strong>Frontend Developer</strong>
+                  <span class="ledger-org">Creative Web Agency</span>
+                </div>
+                <span class="mono-tag muted">2021 &mdash; 2022</span>
+              </div>
+            </div>
+
+            <div class="ledger-block">
+              <h3 class="mono-label">Core Toolkit</h3>
+              <div class="toolkit-pills">
+                <span>Figma</span>
+                <span>HTML5 / Semantic ARIA</span>
+                <span>CSS3 / Grid / Flexbox</span>
+                <span>JavaScript (ES6+)</span>
+                <span>TypeScript</span>
+                <span>React / Next.js</span>
+                <span>Design Tokens</span>
+                <span>Motion / GSAP</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-intro">
+            <p class="section-kicker"><span class="mono-index">04</span> Contact</p>
+            <h2 class="section-title">
+              Let&rsquo;s build something <em>thoughtful</em> together.
+            </h2>
+            <p class="contact-copy">
+              Open for product design collaborations, frontend engineering roles, and select
+              freelance commissions. Drop a message or copy my email directly.
+            </p>
+
+            <div class="email-copy-box">
+              <span class="email-address" id="emailText">ankiya91@gmail.com</span>
+              <button class="copy-btn" id="copyEmailBtn" type="button" aria-label="Copy email address">
+                <span id="copyBtnText">Copy Email</span>
+              </button>
+            </div>
+
+            <div class="social-links" aria-label="Social links">
+              <a href="https://github.com/khnl-ankit" target="_blank" rel="noreferrer noopener">GitHub</a>
+              <!--<a href="https://linkedin.com" target="_blank" rel="noreferrer noopener">LinkedIn</a>-->
+              <a href="https://x.com" target="_blank" rel="noreferrer noopener">X / Twitter</a>
+            </div>
+          </div>
+
+          <form
+            class="contact-form"
+            id="contactForm"
+            action="https://formspree.io/f/xaqlpodk"
+            method="POST"
+            novalidate
+          >
+            <input type="text" name="_gotcha" style="display: none" tabindex="-1" autocomplete="off">
+            <div class="form-field">
+              <label for="nameInput">Your Name</label>
+              <input id="nameInput" name="name" type="text" placeholder="Jhon Doe" required autocomplete="name">
+            </div>
+
+            <div class="form-field">
+              <label for="emailInput">Email Address</label>
+              <input id="emailInput" name="email" type="email" placeholder="jhon@company.com" required autocomplete="email">
+            </div>
+
+            <div class="form-field">
+              <label for="messageInput">Project Brief</label>
+              <textarea id="messageInput" name="message" rows="4" placeholder="Tell me about your product, timeline, or design challenge..." required></textarea>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary btn-full">Send Inquiry</button>
+              <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear">2026</span> Ankit Khanal. Designed &amp; built with vanilla HTML, CSS &amp; JS.</p>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal Drawer -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel" role="document">
+      <div class="modal-header">
+        <span class="mono-tag" id="modalMeta">2026 &mdash; UI/UX Design</span>
+        <button class="modal-close" id="modalClose" type="button" aria-label="Close case study">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <h2 class="modal-title" id="modalTitle">Project Title</h2>
+      <p class="modal-subtitle" id="modalSubtitle"></p>
+
+      <div class="modal-stats" id="modalStats"></div>
+
+      <div class="modal-sections">
+        <div>
+          <h3 class="mono-label">The Challenge</h3>
+          <p id="modalChallenge"></p>
+        </div>
+        <div>
+          <h3 class="mono-label">Design &amp; Engineering Solution</h3>
+          <p id="modalSolution"></p>
+        </div>
+        <div>
+          <h3 class="mono-label">Stack &amp; Deliverables</h3>
+          <div class="toolkit-pills" id="modalDeliverables"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
