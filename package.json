@@ -1,0 +1,23 @@
+{
+  "name": "primary",
+  "version": "1.0.0",
+  "description": "A dark minimalist, editorial-style portfolio built with pure **HTML5**, **CSS3**, and **Vanilla JavaScript** (zero build tools or dependencies required).",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/khnl-ankit/PORTFOLIO.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/khnl-ankit/PORTFOLIO/issues"
+  },
+  "homepage": "https://github.com/khnl-ankit/PORTFOLIO#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
